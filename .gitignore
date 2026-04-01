@@ -2,3 +2,8 @@
 *.pdf 
 # Фамилия: Соколов 
 !SokolovMS.pdf 
+# Ignore build output directories
+**/bin/
+**/obj/
+bin/
+obj/
