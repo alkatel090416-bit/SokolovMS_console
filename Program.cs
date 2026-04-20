@@ -8,6 +8,7 @@
         }
         // Соколов Максим Сергеевич Ам-1-25
         //new_feature
+        //solve task2
     }
 }
 "//solve task3" 
