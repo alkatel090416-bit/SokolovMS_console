@@ -11,6 +11,5 @@
         //solve task2
     }
 }
-"//solve task3" 
-"//solve task4" 
-"//solve task4" 
+//solve task3 
+//solve task4
