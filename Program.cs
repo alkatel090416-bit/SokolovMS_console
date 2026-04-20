@@ -10,3 +10,4 @@
         //new_feature
     }
 }
+"//solve task3" 
